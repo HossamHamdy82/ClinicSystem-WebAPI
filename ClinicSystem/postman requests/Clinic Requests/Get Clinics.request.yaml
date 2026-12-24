@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/clinics"
+method: GET
+body:
+  type: json
+  content: ""
+examples: .resources/Get Clinics.resources/examples
+order: 1000

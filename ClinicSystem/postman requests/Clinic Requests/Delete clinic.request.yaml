@@ -1,0 +1,5 @@
+$kind: http-request
+url: "{{baseUrl}}/clinics/9"
+method: DELETE
+examples: .resources/Delete clinic.resources/examples
+order: 5000

@@ -1,0 +1,19 @@
+$kind: http-request
+description: ""
+url: "{{baseUrl}}/clinics"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Test\",\r
+
+    \    \"specialty\": \"Test\",\r
+
+    \    \"location\": \"Test\",\r
+
+    \    \"phone\": \"Test\"\r
+
+    }"
+examples: .resources/Create Clinic.resources/examples
+order: 3000

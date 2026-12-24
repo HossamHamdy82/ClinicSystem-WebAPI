@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/doctors"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"FullName\": \"Ahmed Ali\",\r
+
+    \    \"Email\": \"Ahmed@gmail.com\",\r
+
+    \    \"Phone\": \"012234353454\",\r
+
+    \    \"Title\": 2,\r
+
+    \    \"ClinicId\": 3\r
+
+    }"
+order: 1000

@@ -1,0 +1,61 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/clinics"
+  method: GET
+  body:
+    type: json
+    content: ""
+response:
+  statusCode: 200
+  statusText: ""
+  headers:
+    :status: "200"
+    content-type: application/json; charset=utf-8
+    date: Thu, 24 Dec 2026 01:43:31 GMT
+    server: Kestrel
+  body:
+    type: json
+    content: |-
+      [
+        {
+          "id": 2,
+          "name": "Cardiology",
+          "specialty": "Heart and blood vessels",
+          "location": "Building A, Floor 3",
+          "phone": "0223456701",
+          "isActive": true
+        },
+        {
+          "id": 3,
+          "name": "Pediatrics",
+          "specialty": "Children's health",
+          "location": "Building A, Floor 1",
+          "phone": "0223456702",
+          "isActive": true
+        },
+        {
+          "id": 4,
+          "name": "Dermatology",
+          "specialty": "Skin, hair and nails",
+          "location": "Building B, Floor 2",
+          "phone": "0223456703",
+          "isActive": true
+        },
+        {
+          "id": 5,
+          "name": "Orthopedics",
+          "specialty": "Bones and joints",
+          "location": "Building B, Floor 1",
+          "phone": "0223456704",
+          "isActive": true
+        },
+        {
+          "id": 6,
+          "name": "Dentistry",
+          "specialty": "Teeth and gums",
+          "location": "Building C, Floor 1",
+          "phone": "0223456705",
+          "isActive": true
+        }
+      ]
+order: 1000

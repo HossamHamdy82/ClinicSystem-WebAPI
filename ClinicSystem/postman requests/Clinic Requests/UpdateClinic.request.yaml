@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/clinics/8"
+method: PUT
+headers:
+  id: "7"
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Perfect\",\r
+
+    \    \"specialty\": \"Dental\",\r
+
+    \    \"location\": \"Test\",\r
+
+    \    \"phone\": \"0233434345\"\r
+
+    }"
+examples: .resources/UpdateClinic.resources/examples
+order: 4000

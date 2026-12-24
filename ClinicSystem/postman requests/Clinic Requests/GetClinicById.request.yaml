@@ -1,0 +1,5 @@
+$kind: http-request
+url: "{{baseUrl}}/clinics/3"
+method: GET
+examples: .resources/GetClinicById.resources/examples
+order: 2000

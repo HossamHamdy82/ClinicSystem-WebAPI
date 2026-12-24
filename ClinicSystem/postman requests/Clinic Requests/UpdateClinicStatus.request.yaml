@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{baseUrl}}/clinics/5/status"
+method: PATCH
+body:
+  type: json
+  content: "{\r\n    \"status\": false\r\n}"
+examples: .resources/UpdateClinicStatus.resources/examples
+order: 6000

@@ -1,0 +1,24 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/clinics/3"
+  method: GET
+response:
+  statusCode: 200
+  statusText: ""
+  headers:
+    :status: "200"
+    content-type: application/json; charset=utf-8
+    date: Thu, 24 Dec 2026 01:55:12 GMT
+    server: Kestrel
+  body:
+    type: json
+    content: |-
+      {
+        "id": 3,
+        "name": "Pediatrics",
+        "specialty": "Children's health",
+        "location": "Building A, Floor 1",
+        "phone": "0223456702",
+        "isActive": true
+      }
+order: 1000

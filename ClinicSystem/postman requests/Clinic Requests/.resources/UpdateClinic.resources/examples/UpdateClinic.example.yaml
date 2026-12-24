@@ -1,0 +1,30 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/clinics/8"
+  method: PUT
+  headers:
+    id: "7"
+  body:
+    type: json
+    content: "{\r
+
+      \    \"name\": \"Perfect\",\r
+
+      \    \"specialty\": \"Dental\",\r
+
+      \    \"location\": \"Test\",\r
+
+      \    \"phone\": \"0233434345\"\r
+
+      }"
+response:
+  statusCode: 204
+  statusText: ""
+  headers:
+    :status: "204"
+    date: Thu, 24 Dec 2026 02:51:21 GMT
+    server: Kestrel
+  body:
+    type: text
+    content: ""
+order: 1000

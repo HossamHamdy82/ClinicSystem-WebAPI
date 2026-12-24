@@ -1,0 +1,18 @@
+$kind: http-example
+request:
+  url: "{{baseUrl}}/clinics/5/status"
+  method: PATCH
+  body:
+    type: json
+    content: "{\r\n    \"status\": false\r\n}"
+response:
+  statusCode: 204
+  statusText: ""
+  headers:
+    :status: "204"
+    date: Thu, 24 Dec 2026 03:00:50 GMT
+    server: Kestrel
+  body:
+    type: text
+    content: ""
+order: 1000
